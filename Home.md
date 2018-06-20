@@ -1,1 +1,1 @@
-Welcome to the guidelines wiki!
+Co-creación de guidelines y documentos.
